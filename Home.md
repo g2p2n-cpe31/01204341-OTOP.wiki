@@ -16,8 +16,8 @@ Epics2
 Epics3
 
 ## Members
-1.Poon Shotateerawasu
-2.Chitsanupong Voravijitchaikul
-3.Kanlaya Jeeracheeweekul
-4.Phatsachol Paotitatham
-5.Jarawee Thongcharoen
+*1.Poon Shotateerawasu
+*2.Chitsanupong Voravijitchaikul
+*3.Kanlaya Jeeracheeweekul
+*4.Phatsachol Paotitatham
+*5.Jarawee Thongcharoen
